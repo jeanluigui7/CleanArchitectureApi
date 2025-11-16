@@ -1,0 +1,11 @@
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\bin\Release\net9.0\CleanArchitecture.Domain.deps.json
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\bin\Release\net9.0\CleanArchitecture.Domain.dll
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\bin\Release\net9.0\CleanArchitecture.Domain.pdb
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.AssemblyInfoInputs.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.AssemblyInfo.cs
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.csproj.CoreCompileInputs.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.dll
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\refint\CleanArchitecture.Domain.dll
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\CleanArchitecture.Domain.pdb
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Domain\obj\Release\net9.0\ref\CleanArchitecture.Domain.dll

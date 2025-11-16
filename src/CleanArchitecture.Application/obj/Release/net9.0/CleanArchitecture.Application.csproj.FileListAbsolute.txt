@@ -1,0 +1,5 @@
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Application\obj\Release\net9.0\CleanArchitecture.Application.csproj.AssemblyReference.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Application\obj\Release\net9.0\CleanArchitecture.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Application\obj\Release\net9.0\CleanArchitecture.Application.AssemblyInfoInputs.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Application\obj\Release\net9.0\CleanArchitecture.Application.AssemblyInfo.cs
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Application\obj\Release\net9.0\CleanArchitecture.Application.csproj.CoreCompileInputs.cache

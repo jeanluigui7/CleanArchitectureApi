@@ -1,0 +1,7 @@
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.csproj.AssemblyReference.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\rpswa.dswa.cache.json
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.AssemblyInfoInputs.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.AssemblyInfo.cs
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.csproj.CoreCompileInputs.cache
+C:\Users\luis_\Downloads\Clinica\Clinica\src\Clinica.Api\obj\Release\net9.0\CleanArchitecture.Api.MvcApplicationPartsAssemblyInfo.cache
